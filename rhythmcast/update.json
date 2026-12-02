@@ -1,47 +1,47 @@
 {
   "_comment": "리듬예보 새 버전 안내 시트의 바뀐 내용 문구 (앱 lib/services/app_update.dart가 읽음). version = 새 아이폰 버전 이름, androidVersionCode = 새 Play versionCode보다 크지 않은 값. 설치된 버전보다 새로울 때만 문구를 보여 준다.",
-  "version": "1.0.10",
-  "androidVersionCode": 24,
+  "version": "1.1.0",
+  "androidVersionCode": 25,
   "notes": {
     "ko": [
-      "아침 알림을 누르면 바로 측정 화면이 열려요.",
-      "청소년 사용자의 개인정보 보호를 강화했어요."
+      "홈 화면 위젯이 생겼어요! 오늘의 컨디션, 이번 주 리듬 예보, 오늘의 운세를 앱을 열지 않고 볼 수 있어요.",
+      "오늘의 컨디션 위젯의 \"측정\" 버튼을 누르면 바로 측정이 시작돼요."
     ],
     "en": [
-      "Tapping the morning reminder now opens the measurement screen right away.",
-      "Stronger privacy protection for younger users."
+      "Home screen widgets are here! See Today's condition, the weekly rhythm forecast and Today's fortune without opening the app.",
+      "Tap \"Measure\" on the Today's condition widget to start measuring right away."
     ],
     "ja": [
-      "朝の通知をタップすると、すぐに測定画面が開くようになりました。",
-      "若い利用者のプライバシー保護を強化しました。"
+      "ホーム画面ウィジェットが登場！今日のコンディション、今週のリズム予報、今日の運勢をアプリを開かずに見られます。",
+      "今日のコンディションウィジェットの「測定」をタップすると、すぐに測定が始まります。"
     ],
     "vi": [
-      "Chạm vào thông báo buổi sáng giờ sẽ mở ngay màn hình đo.",
-      "Tăng cường bảo vệ quyền riêng tư cho người dùng chưa đủ tuổi."
+      "Đã có tiện ích màn hình chính! Xem tình trạng hôm nay, dự báo nhịp tuần này và vận may hôm nay mà không cần mở ứng dụng.",
+      "Chạm \"Đo\" trên tiện ích tình trạng hôm nay để bắt đầu đo ngay."
     ],
     "zh": [
-      "点击早晨提醒通知后，会直接打开测量页面。",
-      "加强了对未成年用户的隐私保护。"
+      "新增主屏幕小组件！无需打开应用即可查看今日状态、本周节律预报和今日运势。",
+      "点击今日状态小组件上的“测量”即可立即开始测量。"
     ],
     "zh_Hant": [
-      "點一下早晨提醒通知，就會直接開啟測量畫面。",
-      "加強了對未成年使用者的隱私保護。"
+      "新增主畫面小工具！不必打開 App 就能查看今日狀態、本週節律預報和今日運勢。",
+      "點一下今日狀態小工具上的「測量」，就能立即開始測量。"
     ],
     "es": [
-      "Al tocar el recordatorio de la mañana, ahora se abre directamente la pantalla de medición.",
-      "Mayor protección de la privacidad para usuarios menores de edad."
+      "¡Llegaron los widgets para la pantalla de inicio! Consulta tu condición de hoy, el pronóstico de ritmo semanal y tu fortuna de hoy sin abrir la app.",
+      "Toca \"Medir\" en el widget de condición de hoy para empezar a medir al instante."
     ],
     "pt": [
-      "Ao tocar no lembrete da manhã, a tela de medição agora abre diretamente.",
-      "Mais proteção de privacidade para usuários menores de idade."
+      "Chegaram os widgets da tela inicial! Veja a condição de hoje, a previsão de ritmo da semana e a sorte de hoje sem abrir o app.",
+      "Toque em \"Medir\" no widget de condição de hoje para começar a medir na hora."
     ],
     "id": [
-      "Mengetuk pengingat pagi kini langsung membuka layar pengukuran.",
-      "Perlindungan privasi yang lebih kuat untuk pengguna di bawah umur."
+      "Widget layar utama kini hadir! Lihat kondisi hari ini, prakiraan ritme minggu ini, dan ramalan hari ini tanpa membuka aplikasi.",
+      "Ketuk \"Ukur\" di widget kondisi hari ini untuk langsung mulai mengukur."
     ],
     "th": [
-      "แตะการแจ้งเตือนตอนเช้าแล้วจะเปิดหน้าการวัดได้ทันที",
-      "เพิ่มการปกป้องความเป็นส่วนตัวสำหรับผู้ใช้ที่อายุยังน้อย"
+      "มีวิดเจ็ตหน้าจอหลักแล้ว! ดูสภาพวันนี้ พยากรณ์จังหวะสัปดาห์นี้ และดวงวันนี้ได้โดยไม่ต้องเปิดแอป",
+      "แตะ \"วัด\" บนวิดเจ็ตสภาพวันนี้เพื่อเริ่มวัดได้ทันที"
     ]
   }
 }
