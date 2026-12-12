@@ -1,47 +1,57 @@
 {
   "_comment": "리듬예보 새 버전 안내 시트의 바뀐 내용 문구 (앱 lib/services/app_update.dart가 읽음). version = 새 아이폰 버전 이름, androidVersionCode = 새 Play versionCode보다 크지 않은 값. 설치된 버전보다 새로울 때만 문구를 보여 준다.",
-  "version": "1.1.0",
-  "androidVersionCode": 25,
+  "version": "1.1.1",
+  "androidVersionCode": 26,
   "notes": {
     "ko": [
-      "홈 화면 위젯이 생겼어요! 오늘의 컨디션, 이번 주 리듬 예보, 오늘의 운세를 앱을 열지 않고 볼 수 있어요.",
-      "오늘의 컨디션 위젯의 \"측정\" 버튼을 누르면 바로 측정이 시작돼요."
+      "이제 손가락 측정 없이 얼굴만 30초 비추면 끝나요.",
+      "얼굴 측정 한 번으로 스트레스·피로도·활력도와 자율신경나이까지 볼 수 있어요.",
+      "측정이 실패하는 일을 크게 줄였어요."
     ],
     "en": [
-      "Home screen widgets are here! See Today's condition, the weekly rhythm forecast and Today's fortune without opening the app.",
-      "Tap \"Measure\" on the Today's condition widget to start measuring right away."
+      "Just show your face for 30 seconds. Finger measurement has been removed.",
+      "One face check now shows stress, fatigue, vitality and autonomic age.",
+      "Measurements fail far less often."
     ],
     "ja": [
-      "ホーム画面ウィジェットが登場！今日のコンディション、今週のリズム予報、今日の運勢をアプリを開かずに見られます。",
-      "今日のコンディションウィジェットの「測定」をタップすると、すぐに測定が始まります。"
-    ],
-    "vi": [
-      "Đã có tiện ích màn hình chính! Xem tình trạng hôm nay, dự báo nhịp tuần này và vận may hôm nay mà không cần mở ứng dụng.",
-      "Chạm \"Đo\" trên tiện ích tình trạng hôm nay để bắt đầu đo ngay."
+      "指での測定をなくし、顔を30秒映すだけで終わるようになりました。",
+      "顔の測定1回で、ストレス・疲労度・活力度と自律神経年齢まで見られます。",
+      "測定に失敗することを大きく減らしました。"
     ],
     "zh": [
-      "新增主屏幕小组件！无需打开应用即可查看今日状态、本周节律预报和今日运势。",
-      "点击今日状态小组件上的“测量”即可立即开始测量。"
+      "取消了手指测量，只需对准面部30秒即可完成。",
+      "一次面部测量即可查看压力、疲劳度、活力度和自律神经年龄。",
+      "大幅减少了测量失败的情况。"
     ],
     "zh_Hant": [
-      "新增主畫面小工具！不必打開 App 就能查看今日狀態、本週節律預報和今日運勢。",
-      "點一下今日狀態小工具上的「測量」，就能立即開始測量。"
+      "取消了手指測量，只要對準臉部30秒就完成。",
+      "一次臉部測量就能看到壓力、疲勞度、活力度和自律神經年齡。",
+      "大幅減少了測量失敗的情況。"
     ],
     "es": [
-      "¡Llegaron los widgets para la pantalla de inicio! Consulta tu condición de hoy, el pronóstico de ritmo semanal y tu fortuna de hoy sin abrir la app.",
-      "Toca \"Medir\" en el widget de condición de hoy para empezar a medir al instante."
+      "Ahora solo necesitas mostrar tu cara durante 30 segundos. Quitamos la medición con el dedo.",
+      "Una sola medición con la cara muestra estrés, fatiga, vitalidad y edad autonómica.",
+      "Las mediciones fallan mucho menos."
     ],
     "pt": [
-      "Chegaram os widgets da tela inicial! Veja a condição de hoje, a previsão de ritmo da semana e a sorte de hoje sem abrir o app.",
-      "Toque em \"Medir\" no widget de condição de hoje para começar a medir na hora."
+      "Agora basta mostrar o rosto por 30 segundos. Removemos a medição com o dedo.",
+      "Uma medição pelo rosto mostra estresse, cansaço, vitalidade e idade autonômica.",
+      "As medições falham muito menos."
     ],
     "id": [
-      "Widget layar utama kini hadir! Lihat kondisi hari ini, prakiraan ritme minggu ini, dan ramalan hari ini tanpa membuka aplikasi.",
-      "Ketuk \"Ukur\" di widget kondisi hari ini untuk langsung mulai mengukur."
+      "Kini cukup tunjukkan wajah selama 30 detik. Pengukuran dengan jari sudah dihapus.",
+      "Satu kali ukur wajah menampilkan stres, kelelahan, vitalitas, dan usia otonom.",
+      "Pengukuran jauh lebih jarang gagal."
     ],
     "th": [
-      "มีวิดเจ็ตหน้าจอหลักแล้ว! ดูสภาพวันนี้ พยากรณ์จังหวะสัปดาห์นี้ และดวงวันนี้ได้โดยไม่ต้องเปิดแอป",
-      "แตะ \"วัด\" บนวิดเจ็ตสภาพวันนี้เพื่อเริ่มวัดได้ทันที"
+      "ตอนนี้แค่ส่องใบหน้า 30 วินาทีก็เสร็จ เลิกใช้การวัดด้วยนิ้วแล้ว",
+      "วัดใบหน้าครั้งเดียวดูได้ทั้งความเครียด ความเหนื่อยล้า ความกระปรี้กระเปร่า และอายุระบบประสาทอัตโนมัติ",
+      "ลดการวัดไม่สำเร็จลงได้มาก"
+    ],
+    "vi": [
+      "Giờ chỉ cần đưa khuôn mặt vào camera 30 giây. Đã bỏ đo bằng ngón tay.",
+      "Một lần đo khuôn mặt cho thấy căng thẳng, mệt mỏi, sức sống và tuổi thần kinh tự chủ.",
+      "Giảm mạnh số lần đo thất bại."
     ]
   }
 }
