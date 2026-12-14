@@ -1,57 +1,67 @@
 {
   "_comment": "리듬예보 새 버전 안내 시트의 바뀐 내용 문구 (앱 lib/services/app_update.dart가 읽음). version = 새 아이폰 버전 이름, androidVersionCode = 새 Play versionCode보다 크지 않은 값. 설치된 버전보다 새로울 때만 문구를 보여 준다.",
-  "version": "1.1.1",
-  "androidVersionCode": 26,
+  "version": "1.1.2",
+  "androidVersionCode": 27,
   "notes": {
     "ko": [
       "이제 손가락 측정 없이 얼굴만 30초 비추면 끝나요.",
       "얼굴 측정 한 번으로 스트레스·피로도·활력도와 자율신경나이까지 볼 수 있어요.",
-      "측정이 실패하는 일을 크게 줄였어요."
+      "측정이 실패하는 일을 크게 줄였어요.",
+      "아침 알림 문구를 지금 측정 방식(얼굴 30초)에 맞게 고쳤어요."
     ],
     "en": [
       "Just show your face for 30 seconds. Finger measurement has been removed.",
       "One face check now shows stress, fatigue, vitality and autonomic age.",
-      "Measurements fail far less often."
+      "Measurements fail far less often.",
+      "Updated the morning reminder messages to match the current 30-second face measurement."
     ],
     "ja": [
       "指での測定をなくし、顔を30秒映すだけで終わるようになりました。",
       "顔の測定1回で、ストレス・疲労度・活力度と自律神経年齢まで見られます。",
-      "測定に失敗することを大きく減らしました。"
+      "測定に失敗することを大きく減らしました。",
+      "朝の通知の文言を、今の測定方法（顔で30秒）に合わせて修正しました。"
     ],
     "zh": [
       "取消了手指测量，只需对准面部30秒即可完成。",
       "一次面部测量即可查看压力、疲劳度、活力度和自律神经年龄。",
-      "大幅减少了测量失败的情况。"
+      "大幅减少了测量失败的情况。",
+      "早间提醒文案已更新，与现在的测量方式（面部30秒）一致。"
     ],
     "zh_Hant": [
       "取消了手指測量，只要對準臉部30秒就完成。",
       "一次臉部測量就能看到壓力、疲勞度、活力度和自律神經年齡。",
-      "大幅減少了測量失敗的情況。"
+      "大幅減少了測量失敗的情況。",
+      "早晨提醒的文字已更新，與現在的測量方式（臉部30秒）一致。"
     ],
     "es": [
       "Ahora solo necesitas mostrar tu cara durante 30 segundos. Quitamos la medición con el dedo.",
       "Una sola medición con la cara muestra estrés, fatiga, vitalidad y edad autonómica.",
-      "Las mediciones fallan mucho menos."
+      "Las mediciones fallan mucho menos.",
+      "Actualizamos los mensajes del recordatorio matutino según la medición actual de 30 segundos con la cara."
     ],
     "pt": [
       "Agora basta mostrar o rosto por 30 segundos. Removemos a medição com o dedo.",
       "Uma medição pelo rosto mostra estresse, cansaço, vitalidade e idade autonômica.",
-      "As medições falham muito menos."
+      "As medições falham muito menos.",
+      "Atualizamos as mensagens do lembrete da manhã de acordo com a medição atual de 30 segundos pelo rosto."
     ],
     "id": [
       "Kini cukup tunjukkan wajah selama 30 detik. Pengukuran dengan jari sudah dihapus.",
       "Satu kali ukur wajah menampilkan stres, kelelahan, vitalitas, dan usia otonom.",
-      "Pengukuran jauh lebih jarang gagal."
+      "Pengukuran jauh lebih jarang gagal.",
+      "Pesan pengingat pagi diperbarui sesuai cara ukur sekarang (wajah 30 detik)."
     ],
     "th": [
       "ตอนนี้แค่ส่องใบหน้า 30 วินาทีก็เสร็จ เลิกใช้การวัดด้วยนิ้วแล้ว",
       "วัดใบหน้าครั้งเดียวดูได้ทั้งความเครียด ความเหนื่อยล้า ความกระปรี้กระเปร่า และอายุระบบประสาทอัตโนมัติ",
-      "ลดการวัดไม่สำเร็จลงได้มาก"
+      "ลดการวัดไม่สำเร็จลงได้มาก",
+      "ปรับข้อความแจ้งเตือนตอนเช้าให้ตรงกับวิธีวัดปัจจุบัน (ส่องใบหน้า 30 วินาที)"
     ],
     "vi": [
       "Giờ chỉ cần đưa khuôn mặt vào camera 30 giây. Đã bỏ đo bằng ngón tay.",
       "Một lần đo khuôn mặt cho thấy căng thẳng, mệt mỏi, sức sống và tuổi thần kinh tự chủ.",
-      "Giảm mạnh số lần đo thất bại."
+      "Giảm mạnh số lần đo thất bại.",
+      "Cập nhật lời nhắc buổi sáng cho đúng với cách đo hiện tại (đo khuôn mặt 30 giây)."
     ]
   }
 }
