@@ -1,7 +1,7 @@
 {
   "_comment": "리듬예보 새 버전 안내 시트의 바뀐 내용 문구 (앱 lib/services/app_update.dart가 읽음). version = 새 아이폰 버전 이름, androidVersionCode = 새 Play versionCode보다 크지 않은 값. 설치된 버전보다 새로울 때만 문구를 보여 준다.",
   "version": "1.1.4",
-  "androidVersionCode": 30,
+  "androidVersionCode": 31,
   "notes": {
     "ko": [
       "얼굴 측정 결과가 늘 한쪽으로 쏠리지 않도록, 최근 2주 동안의 내 평소 측정값과 비교해서 보여 드려요.",
