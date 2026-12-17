@@ -1,9 +1,11 @@
 {
   "_comment": "리듬예보 새 버전 안내 시트의 바뀐 내용 문구 (앱 lib/services/app_update.dart가 읽음). version = 새 아이폰 버전 이름, androidVersionCode = 새 Play versionCode보다 크지 않은 값. 설치된 버전보다 새로울 때만 문구를 보여 준다.",
-  "version": "1.1.3",
-  "androidVersionCode": 28,
+  "version": "1.1.4",
+  "androidVersionCode": 30,
   "notes": {
     "ko": [
+      "얼굴 측정 결과가 늘 한쪽으로 쏠리지 않도록, 최근 2주 동안의 내 평소 측정값과 비교해서 보여 드려요.",
+      "운영자 정보를 크래프트웍스(CRAFT Works)로 바꿨어요.",
       "이제 손가락 측정 없이 얼굴만 30초 비추면 끝나요.",
       "얼굴 측정 한 번으로 스트레스·피로도·활력도와 자율신경나이까지 볼 수 있어요.",
       "측정이 실패하는 일을 크게 줄였어요.",
@@ -12,6 +14,8 @@
       "펼친 아이폰 듀오에서도 화면을 꽉 채워 쓸 수 있어요. 측정 화면도 가로에 맞게 바뀌었어요."
     ],
     "en": [
+      "Face check results are now compared with your own usual readings from the past 2 weeks, so they no longer lean one way.",
+      "Operator information updated to CRAFT Works.",
       "Just show your face for 30 seconds. Finger measurement has been removed.",
       "One face check now shows stress, fatigue, vitality and autonomic age.",
       "Measurements fail far less often.",
@@ -20,6 +24,8 @@
       "RhythmCast now fills the screen on an unfolded iPhone Duo, with a landscape layout for measuring."
     ],
     "ja": [
+      "顔測定の結果がいつも一方に偏らないよう、直近2週間のあなたの普段の測定値と比べて表示するようにしました。",
+      "運営者情報をCRAFT Worksに変更しました。",
       "指での測定をなくし、顔を30秒映すだけで終わるようになりました。",
       "顔の測定1回で、ストレス・疲労度・活力度と自律神経年齢まで見られます。",
       "測定に失敗することを大きく減らしました。",
@@ -28,6 +34,8 @@
       "開いたiPhone Duoでも画面いっぱいに使えるようになりました。測定画面も横向きに合わせて変わりました。"
     ],
     "zh": [
+      "面部测量结果现在会与你最近2周的平时测量值进行比较，不再总是偏向一边。",
+      "运营方信息已更改为 CRAFT Works。",
       "取消了手指测量，只需对准面部30秒即可完成。",
       "一次面部测量即可查看压力、疲劳度、活力度和自律神经年龄。",
       "大幅减少了测量失败的情况。",
@@ -36,6 +44,8 @@
       "展开的 iPhone Duo 上也能全屏使用了，测量界面也适配了横屏。"
     ],
     "zh_Hant": [
+      "臉部測量結果現在會與你最近2週的平時測量值比較，不再總是偏向一邊。",
+      "營運方資訊已變更為 CRAFT Works。",
       "取消了手指測量，只要對準臉部30秒就完成。",
       "一次臉部測量就能看到壓力、疲勞度、活力度和自律神經年齡。",
       "大幅減少了測量失敗的情況。",
@@ -44,6 +54,8 @@
       "展開的 iPhone Duo 也能全螢幕使用了，測量畫面也配合橫向調整。"
     ],
     "es": [
+      "Los resultados de la medición con la cara ahora se comparan con tus valores habituales de las últimas 2 semanas, para que no se inclinen siempre hacia un lado.",
+      "Actualizamos los datos del operador a CRAFT Works.",
       "Ahora solo necesitas mostrar tu cara durante 30 segundos. Quitamos la medición con el dedo.",
       "Una sola medición con la cara muestra estrés, fatiga, vitalidad y edad autonómica.",
       "Las mediciones fallan mucho menos.",
@@ -52,6 +64,8 @@
       "Ahora la app ocupa toda la pantalla en un iPhone Duo abierto, con un diseño horizontal para medir."
     ],
     "pt": [
+      "Os resultados da medição pelo rosto agora são comparados com seus valores habituais das últimas 2 semanas, para não ficarem sempre puxados para um lado.",
+      "Atualizamos os dados do operador para CRAFT Works.",
       "Agora basta mostrar o rosto por 30 segundos. Removemos a medição com o dedo.",
       "Uma medição pelo rosto mostra estresse, cansaço, vitalidade e idade autonômica.",
       "As medições falham muito menos.",
@@ -60,6 +74,8 @@
       "Agora o app ocupa a tela inteira no iPhone Duo aberto, com um layout horizontal para medir."
     ],
     "id": [
+      "Hasil pengukuran wajah kini dibandingkan dengan nilai biasamu selama 2 minggu terakhir, agar tidak selalu condong ke satu sisi.",
+      "Informasi operator diperbarui menjadi CRAFT Works.",
       "Kini cukup tunjukkan wajah selama 30 detik. Pengukuran dengan jari sudah dihapus.",
       "Satu kali ukur wajah menampilkan stres, kelelahan, vitalitas, dan usia otonom.",
       "Pengukuran jauh lebih jarang gagal.",
@@ -68,6 +84,8 @@
       "Kini aplikasi memenuhi layar di iPhone Duo yang dibuka, dengan tata letak mendatar untuk pengukuran."
     ],
     "th": [
+      "ผลการวัดด้วยใบหน้าจะเทียบกับค่าปกติของคุณในช่วง 2 สัปดาห์ที่ผ่านมา เพื่อไม่ให้ผลเอียงไปทางเดียวเสมอ",
+      "เปลี่ยนข้อมูลผู้ให้บริการเป็น CRAFT Works แล้ว",
       "ตอนนี้แค่ส่องใบหน้า 30 วินาทีก็เสร็จ เลิกใช้การวัดด้วยนิ้วแล้ว",
       "วัดใบหน้าครั้งเดียวดูได้ทั้งความเครียด ความเหนื่อยล้า ความกระปรี้กระเปร่า และอายุระบบประสาทอัตโนมัติ",
       "ลดการวัดไม่สำเร็จลงได้มาก",
@@ -76,6 +94,8 @@
       "ตอนนี้แอปเต็มจอบน iPhone Duo ตอนกางออก และหน้าจอวัดก็ปรับให้เหมาะกับแนวนอนแล้ว"
     ],
     "vi": [
+      "Kết quả đo bằng khuôn mặt giờ được so sánh với giá trị thường ngày của bạn trong 2 tuần gần đây, để không còn luôn lệch về một phía.",
+      "Đã cập nhật thông tin đơn vị vận hành thành CRAFT Works.",
       "Giờ chỉ cần đưa khuôn mặt vào camera 30 giây. Đã bỏ đo bằng ngón tay.",
       "Một lần đo khuôn mặt cho thấy căng thẳng, mệt mỏi, sức sống và tuổi thần kinh tự chủ.",
       "Giảm mạnh số lần đo thất bại.",
